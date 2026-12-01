@@ -14,6 +14,8 @@ A preview of what this project looks like when deployed can be viewed on Vercel 
 ## Project Structure
 ```
 Customisable-Image-Gallery-JavaScript/
+└─Project-Photos                        # Screenshots of the project deployment on Vercel for easy reference
+├    └─ Reference_Image.png
 ├─ README.md
 ├─ sample images for testing.txt        # Contains sample URLs that a user can use to test the page with. Not necessary for page function.
 ├─ index.html                           # Landing page.
