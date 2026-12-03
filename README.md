@@ -21,3 +21,6 @@ Customisable-Image-Gallery-JavaScript/
 ├─ script.js                            # JavaScript file for the page's function.
 └─ style.css                            # Page styling.
 ```
+
+## Installation
+The project files can be downloaded as-is, and the website can be launched by opening index.html in a web browser.
